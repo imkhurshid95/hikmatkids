@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hikmat Kids | 3D Moral Stories, Good Habits &amp; Character Building</title>
+  <meta name="description" content="Hikmat Kids is a family-friendly 3D animated storytelling world teaching children honesty, kindness, respect, and good habits—crafted with expressive voiceovers and sound effects, without background music." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <!-- Playful Kids & Clean Reading Fonts: Fredoka & Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hikmat: {
+              green: '#4C8C2B',
+              forest: '#15803D',
+              pink: '#EE4B8B',
+              sun: '#FACC15',
+              sky: '#38BDF8',
+              cream: '#FFFDF7'
+            }
+          },
+          fontFamily: {
+            display: ['"Fredoka"', 'sans-serif'],
+            sans: ['"Nunito"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFDF7;
+      color: #1E293B;
+    }
+    .playful-hero-bg {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(76, 140, 43, 0.14), transparent 38%),
+        radial-gradient(circle at 88% 20%, rgba(238, 75, 139, 0.14), transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(250, 204, 21, 0.16), transparent 45%),
+        linear-gradient(180deg, #F0FDF4 0%, #FFFDF7 100%);
+    }
+    .bouncy-card {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.28s ease;
+    }
+    .bouncy-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 35px -12px rgba(76, 140, 43, 0.18);
+    }
+  </style>
+</head>
+<body id="home" class="font-sans antialiased selection:bg-pink-500 selection:text-white">
+
+  <!-- TOP ANNOUNCEMENT RIBBON -->
+  <div class="bg-gradient-to-r from-emerald-600 via-teal-600 to-sky-600 text-white text-xs font-extrabold py-2 px-4 text-center">
+    ✨ New 3D Moral Stories on YouTube • 100% Music-Free (Vocal &amp; Sound Effects Only) • Kid-Safe Family Entertainment
+  </div>
+
+  <!-- COLORFUL PLAYFUL NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b-2 border-emerald-100 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Extracted Square Emblem + Brand Title -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-13 h-13 rounded-2xl bg-white p-1 flex items-center justify-center ring-2 ring-emerald-400/80 shadow-xs group-hover:ring-pink-400 transition">
+            <img src="logo.png" alt="Hikmat Kids Emblem" class="w-11 h-11 object-contain" />
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-2xl tracking-tight text-[#4C8C2B] leading-none">
+              Hikmat
+            </span>
+            <span class="font-display font-bold text-sm tracking-widest text-[#EE4B8B] uppercase leading-none mt-0.5">
+              KIDS
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-5 text-sm font-bold text-slate-700">
+          <a href="#home" class="px-3.5 py-1.5 rounded-full bg-emerald-50 text-[#4C8C2B] hover:bg-emerald-100 transition">Home</a>
+          <a href="#episodes" class="hover:text-emerald-600 transition">Featured Episodes</a>
+          <a href="#themes" class="hover:text-pink-500 transition">Moral Themes</a>
+          <a href="#characters" class="px-3.5 py-1.5 rounded-full bg-amber-50 text-amber-700 hover:bg-amber-100 transition">Characters</a>
+          <a href="#crafting" class="hover:text-sky-600 transition">How We Create</a>
+          <a href="#faq" class="hover:text-emerald-600 transition">Parent FAQ</a>
+          <a href="contact.html" class="hover:text-pink-500 transition">Contact</a>
+          <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-600 text-white font-display font-semibold shadow-md shadow-rose-500/25 hover:brightness-105 transition">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+            Subscribe
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" type="button" aria-label="Open Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b-2 border-emerald-100 px-6 py-5 space-y-3 font-bold text-slate-700">
+      <a href="#home" class="block py-1 text-[#4C8C2B] hover:text-emerald-700">Home</a>
+      <a href="#episodes" class="block py-1 hover:text-emerald-600">Featured Episodes</a>
+      <a href="#themes" class="block py-1 hover:text-pink-500">Moral Themes</a>
+      <a href="#characters" class="block py-1 text-amber-700 hover:text-amber-800">Characters</a>
+      <a href="#crafting" class="block py-1 hover:text-sky-600">How We Create</a>
+      <a href="#faq" class="block py-1 hover:text-emerald-600">Parent FAQ</a>
+      <a href="contact.html" class="block py-1 hover:text-pink-500">Contact</a>
+      <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+         class="block w-full text-center py-3 rounded-full bg-gradient-to-r from-rose-500 to-pink-600 text-white font-display">
+        Subscribe on YouTube
+      </a>
+    </div>
+  </header>
+
+  <!-- JOYFUL HERO SECTION -->
+  <section class="playful-hero-bg pt-12 pb-20 lg:pt-16 lg:pb-24 border-b-2 border-emerald-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+
+        <!-- Left Welcome Text -->
+        <div class="lg:col-span-6 text-center lg:text-left">
+          <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-xs font-extrabold text-amber-800 mb-5">
+            <span>🎬 Original 3D Moral Animation</span>
+            <span>•</span>
+            <span>🔇 Vocal &amp; SFX Only (No Instruments)</span>
+          </div>
+
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[52px] text-slate-900 leading-[1.12]">
+            Meaningful 3D Stories &amp; Good Habits for <span class="text-[#4C8C2B]">Curious</span> <span class="text-[#EE4B8B]">Little Minds!</span>
+          </h1>
+
+          <p class="mt-5 text-base sm:text-lg text-slate-600 font-semibold leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            <strong>Hikmat Kids</strong> creates warm, colorful 3D animated stories in simple everyday Hindi and Urdu—helping children build honesty, kindness, patience, and respect for elders through joyful family adventures.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-display font-bold text-base shadow-lg shadow-emerald-500/25 hover:brightness-105 transition">
+              ▶ Watch on YouTube (@hikmatkidsofficial)
+            </a>
+            <a href="#episodes"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white border-2 border-pink-200 text-[#EE4B8B] font-display font-bold text-base hover:bg-pink-50 transition">
+              Explore Stories &amp; Lessons
+            </a>
+          </div>
+
+          <!-- Key Highlights Row -->
+          <div class="mt-9 grid grid-cols-3 gap-3 max-w-lg mx-auto lg:mx-0">
+            <div class="p-3.5 rounded-2xl bg-white border border-emerald-200 text-center shadow-xs">
+              <div class="font-display font-bold text-lg sm:text-xl text-[#4C8C2B]">Ages 3–12</div>
+              <div class="text-[11px] font-bold text-slate-500">Family Friendly</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white border border-pink-200 text-center shadow-xs">
+              <div class="font-display font-bold text-lg sm:text-xl text-[#EE4B8B]">0% Music</div>
+              <div class="text-[11px] font-bold text-slate-500">Vocal &amp; SFX Only</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-white border border-sky-200 text-center shadow-xs">
+              <div class="font-display font-bold text-lg sm:text-xl text-sky-600">Full 3D</div>
+              <div class="text-[11px] font-bold text-slate-500">Original Art</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Showcase Card with Extracted Full 3D Lockup -->
+        <div class="lg:col-span-6">
+          <div class="rounded-[2rem] bg-gradient-to-br from-[#4C8C2B] via-teal-400 to-[#EE4B8B] p-1.5 shadow-xl">
+            <div class="rounded-[1.75rem] bg-white p-6 sm:p-8 text-center">
+              <div class="min-h-56 flex items-center justify-center">
+                <img src="logo-banner.png" alt="Hikmat Kids 3D Characters and Logo Lockup"
+                     onerror="this.onerror=null; this.src='logo.png';"
+                     class="max-h-60 w-full object-contain mx-auto drop-shadow-sm" />
+              </div>
+              <p class="mt-3 text-xs font-bold text-slate-500">
+                Starring Anam, Umar &amp; Their Friendly AI Robot Companion
+              </p>
+              <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold">
+                <span class="text-[#4C8C2B]">● Official Kids Channel</span>
+                <span class="text-[#EE4B8B]">hikmatkids.in</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED EPISODES & STORY WATCHLIST -->
+  <section id="episodes" class="py-20 bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-700 font-display font-bold text-xs uppercase tracking-wider">
+            Story Watchlist
+          </span>
+          <h2 class="mt-2.5 font-display font-bold text-3xl sm:text-4xl text-slate-900">
+            Featured Moral Episodes
+          </h2>
+        </div>
+        <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+           class="text-sm font-extrabold text-[#EE4B8B] hover:text-pink-700">
+          View All Videos on YouTube &rarr;
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Episode Card 1 -->
+        <div class="bouncy-card rounded-3xl bg-[#FFFDF7] border-2 border-emerald-200 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-emerald-500 to-teal-600 p-6 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between text-xs font-extrabold">
+                <span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-xs">Episode • Honesty</span>
+                <span>3D Story</span>
+              </div>
+              <div>
+                <div class="text-3xl mb-1">🌟</div>
+                <p class="font-display font-bold text-lg leading-snug">The Lost Coin &amp; The Honest Heart</p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <p class="text-sm text-slate-600 font-semibold leading-relaxed">
+                When young Umar finds a shiny coin near the market, he faces a choice: keep it for treats or ask Anam and their robot buddy to help find its rightful owner.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2 text-[11px] font-extrabold">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700">Moral: Truthfulness</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">Vocal &amp; SFX Only</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+               class="block w-full text-center py-3 rounded-xl bg-emerald-600 text-white font-display font-bold text-xs hover:bg-emerald-700 transition">
+              ▶ Watch on Hikmat Kids YouTube
+            </a>
+          </div>
+        </div>
+
+        <!-- Episode Card 2 -->
+        <div class="bouncy-card rounded-3xl bg-[#FFFDF7] border-2 border-pink-200 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-rose-500 to-pink-600 p-6 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between text-xs font-extrabold">
+                <span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-xs">Episode • Kindness</span>
+                <span>3D Story</span>
+              </div>
+              <div>
+                <div class="text-3xl mb-1">🧺</div>
+                <p class="font-display font-bold text-lg leading-snug">A Helping Hand for Grandmother</p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <p class="text-sm text-slate-600 font-semibold leading-relaxed">
+                Anam and Umar learn how small acts of care—carrying groceries, speaking gently, and listening patiently—bring immense joy to elders at home.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2 text-[11px] font-extrabold">
+                <span class="px-2.5 py-1 rounded-lg bg-pink-50 text-pink-600">Moral: Respect &amp; Care</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">Family Values</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+               class="block w-full text-center py-3 rounded-xl bg-pink-600 text-white font-display font-bold text-xs hover:bg-pink-700 transition">
+              ▶ Watch on Hikmat Kids YouTube
+            </a>
+          </div>
+        </div>
+
+        <!-- Episode Card 3 -->
+        <div class="bouncy-card rounded-3xl bg-[#FFFDF7] border-2 border-amber-200 overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-amber-500 to-orange-500 p-6 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between text-xs font-extrabold">
+                <span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-xs">Episode • Wisdom</span>
+                <span>3D Story</span>
+              </div>
+              <div>
+                <div class="text-3xl mb-1">🌱</div>
+                <p class="font-display font-bold text-lg leading-snug">The Patience of the Little Sapling</p>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <p class="text-sm text-slate-600 font-semibold leading-relaxed">
+                Why do good things take time? Through a garden adventure, kids discover why hard work, daily patience, and gratitude matter more than rushing.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2 text-[11px] font-extrabold">
+                <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800">Moral: Patience</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">Good Habits</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+               class="block w-full text-center py-3 rounded-xl bg-amber-500 text-slate-950 font-display font-bold text-xs hover:bg-amber-400 transition">
+              ▶ Watch on Hikmat Kids YouTube
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COLORFUL STORY THEMES (4 PILLARS) -->
+  <section id="themes" class="py-20 bg-[#FFFDF7] border-b border-emerald-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="px-4 py-1 rounded-full bg-pink-100 text-[#EE4B8B] font-display font-bold text-xs uppercase tracking-wider">
+          Learning Pillars
+        </span>
+        <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl text-slate-900">
+          Core Values in Every <span class="text-[#4C8C2B]">Hikmat Kids</span> Story
+        </h2>
+        <p class="mt-3 text-slate-600 font-semibold text-sm sm:text-base">
+          Instead of noisy distractions, each episode focuses on practical character building children can apply in daily life.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="bouncy-card rounded-3xl bg-white border-2 border-emerald-200 p-6">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-500 text-white flex items-center justify-center text-xl mb-4">🌟</div>
+          <h3 class="font-display font-bold text-lg text-slate-900">Honesty &amp; Integrity</h3>
+          <p class="mt-2 text-sm text-slate-600 font-semibold leading-relaxed">
+            Encouraging children to speak truthfully, keep promises, and own up to mistakes with courage.
+          </p>
+        </div>
+
+        <div class="bouncy-card rounded-3xl bg-white border-2 border-pink-200 p-6">
+          <div class="w-12 h-12 rounded-2xl bg-pink-500 text-white flex items-center justify-center text-xl mb-4">💖</div>
+          <h3 class="font-display font-bold text-lg text-slate-900">Kindness &amp; Empathy</h3>
+          <p class="mt-2 text-sm text-slate-600 font-semibold leading-relaxed">
+            Sharing with siblings and friends, helping neighbors, and showing compassion to every living creature.
+          </p>
+        </div>
+
+        <div class="bouncy-card rounded-3xl bg-white border-2 border-amber-200 p-6">
+          <div class="w-12 h-12 rounded-2xl bg-amber-400 text-slate-900 flex items-center justify-center text-xl mb-4">🏡</div>
+          <h3 class="font-display font-bold text-lg text-slate-900">Manners &amp; Cleanliness</h3>
+          <p class="mt-2 text-sm text-slate-600 font-semibold leading-relaxed">
+            Greeting elders respectfully, saying thank you, keeping rooms tidy, and avoiding food waste.
+          </p>
+        </div>
+
+        <div class="bouncy-card rounded-3xl bg-white border-2 border-sky-200 p-6">
+          <div class="w-12 h-12 rounded-2xl bg-sky-500 text-white flex items-center justify-center text-xl mb-4">💡</div>
+          <h3 class="font-display font-bold text-lg text-slate-900">Wisdom &amp; Self-Control</h3>
+          <p class="mt-2 text-sm text-slate-600 font-semibold leading-relaxed">
+            Thinking calmly before reacting, controlling anger, and solving problems through teamwork.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET THE CHARACTERS & WORLD (SUB-TABS + FULL IDENTITY & FEATURES) -->
+  <section id="characters" class="py-20 bg-white border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="px-3.5 py-1 rounded-full bg-sky-100 text-sky-700 font-display font-bold text-xs uppercase tracking-wider">
+          Meet the Characters
+        </span>
+        <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl text-slate-900">
+          Anam, Umar &amp; Their Friendly AI Robot
+        </h2>
+        <p class="mt-3 text-slate-600 font-semibold text-sm sm:text-base">
+          Select a character tab below to see each companion's identity, features, story role, and signature look—with zero background music.
+        </p>
+      </div>
+
+      <!-- 3 Character Sub-Tabs -->
+      <div role="tablist" aria-label="Character Sub-Tabs" class="flex flex-wrap items-center justify-center gap-3 mb-10">
+        <button type="button" role="tab" id="tab-anam" aria-selected="true" aria-controls="panel-anam" data-char-tab="anam"
+                class="char-tab-btn px-6 py-3 rounded-full font-display font-bold text-sm sm:text-base bg-pink-500 text-white shadow-md shadow-pink-500/25 transition cursor-pointer">
+          👧🏽 Anam (Ages 5–6)
+        </button>
+        <button type="button" role="tab" id="tab-umar" aria-selected="false" aria-controls="panel-umar" data-char-tab="umar"
+                class="char-tab-btn px-6 py-3 rounded-full font-display font-bold text-sm sm:text-base bg-amber-50 text-amber-800 border-2 border-amber-200 hover:bg-amber-100 transition cursor-pointer">
+          👦🏽 Umar (Ages 3–4)
+        </button>
+        <button type="button" role="tab" id="tab-robot" aria-selected="false" aria-controls="panel-robot" data-char-tab="robot"
+                class="char-tab-btn px-6 py-3 rounded-full font-display font-bold text-sm sm:text-base bg-emerald-50 text-emerald-800 border-2 border-emerald-200 hover:bg-emerald-100 transition cursor-pointer">
+          🤖 Friendly AI Robot
+        </button>
+      </div>
+
+      <!-- Sub-Tab 1: Anam -->
+      <div id="panel-anam" role="tabpanel" aria-labelledby="tab-anam" data-char-panel="anam"
+           class="char-panel rounded-[2rem] bg-[#FFFDF7] border-2 border-pink-200 p-6 sm:p-10 shadow-sm">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 text-center">
+            <div class="rounded-3xl bg-gradient-to-b from-pink-50 to-rose-100/70 border border-pink-200 p-6">
+              <div class="w-24 h-24 mx-auto mb-3 rounded-2xl bg-white p-2 border border-pink-200 flex items-center justify-center">
+                <img src="logo.png" alt="Anam in Hikmat Kids" class="w-full h-full object-contain" />
+              </div>
+              <h3 class="font-display font-bold text-2xl text-slate-900">Anam</h3>
+              <p class="text-xs font-extrabold text-pink-600 uppercase tracking-wider mt-1">
+                Ages 5–6 • Kind &amp; Observant Big Sister
+              </p>
+              <div class="mt-4 inline-block px-3.5 py-1 rounded-full bg-white text-pink-700 font-extrabold text-xs border border-pink-200">
+                Empathy, Manners &amp; Care
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-5">
+            <div>
+              <h4 class="font-display font-bold text-xl sm:text-2xl text-slate-900">
+                Identity &amp; Warm Family Presence
+              </h4>
+              <p class="mt-2 text-sm sm:text-base text-slate-600 font-semibold leading-relaxed">
+                Anam is a 5–6 year old big sister with a gentle heart, bright expressive eyes, a pink headscarf, and a modest green tunic. She notices how everyday actions affect others and brings calm warmth to every story.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-white border border-pink-100">
+                <p class="text-xs font-extrabold text-pink-600 uppercase">Key Features &amp; Traits</p>
+                <ul class="mt-2 space-y-1.5 text-xs sm:text-sm font-semibold text-slate-700">
+                  <li>• Thoughtful listener who spots feelings early</li>
+                  <li>• Polite speech, sharing habits, and elder care</li>
+                  <li>• Soft, encouraging voiceover &amp; warm reactions</li>
+                </ul>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-pink-100">
+                <p class="text-xs font-extrabold text-pink-600 uppercase">Story Role &amp; Signature Identity</p>
+                <p class="mt-2 text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
+                  <strong>Role:</strong> Guides younger brother Umar and turns moral lessons into practical daily manners.
+                </p>
+                <p class="mt-1.5 text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
+                  <strong>Signature:</strong> Pink headscarf + leaf-green outfit with a kind, reassuring wave.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-Tab 2: Umar -->
+      <div id="panel-umar" role="tabpanel" aria-labelledby="tab-umar" data-char-panel="umar"
+           class="char-panel hidden rounded-[2rem] bg-[#FFFDF7] border-2 border-amber-200 p-6 sm:p-10 shadow-sm">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 text-center">
+            <div class="rounded-3xl bg-gradient-to-b from-amber-50 to-yellow-100/80 border border-amber-200 p-6">
+              <div class="w-24 h-24 mx-auto mb-3 rounded-2xl bg-white p-2 border border-amber-200 flex items-center justify-center">
+                <img src="logo.png" alt="Umar in Hikmat Kids" class="w-full h-full object-contain" />
+              </div>
+              <h3 class="font-display font-bold text-2xl text-slate-900">Umar</h3>
+              <p class="text-xs font-extrabold text-amber-700 uppercase tracking-wider mt-1">
+                Ages 3–4 • Curious Little Brother
+              </p>
+              <div class="mt-4 inline-block px-3.5 py-1 rounded-full bg-white text-amber-800 font-extrabold text-xs border border-amber-200">
+                Curiosity, Honesty &amp; Growth
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-5">
+            <div>
+              <h4 class="font-display font-bold text-xl sm:text-2xl text-slate-900">
+                Identity &amp; Playful Curiosity
+              </h4>
+              <p class="mt-2 text-sm sm:text-base text-slate-600 font-semibold leading-relaxed">
+                Umar is a lively 3–4 year old boy wearing a matching green cap, green outfit, and small shoulder bag. Full of wonder, he asks big questions and experiences everyday choices that young viewers easily relate to.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-white border border-amber-100">
+                <p class="text-xs font-extrabold text-amber-700 uppercase">Key Features &amp; Traits</p>
+                <ul class="mt-2 space-y-1.5 text-xs sm:text-sm font-semibold text-slate-700">
+                  <li>• Lively "Why and how?" curiosity in every episode</li>
+                  <li>• Expressive eyes, bouncy energy, and shoulder bag</li>
+                  <li>• Honest realization moments that teach good habits</li>
+                </ul>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-amber-100">
+                <p class="text-xs font-extrabold text-amber-700 uppercase">Story Role &amp; Signature Identity</p>
+                <p class="mt-2 text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
+                  <strong>Role:</strong> Sparks the adventure or dilemma so kids can learn alongside him step by step.
+                </p>
+                <p class="mt-1.5 text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
+                  <strong>Signature:</strong> Green cap + cross-body bag with an excited wave and curious point.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-Tab 3: Friendly AI Robot -->
+      <div id="panel-robot" role="tabpanel" aria-labelledby="tab-robot" data-char-panel="robot"
+           class="char-panel hidden rounded-[2rem] bg-[#FFFDF7] border-2 border-emerald-200 p-6 sm:p-10 shadow-sm">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 text-center">
+            <div class="rounded-3xl bg-gradient-to-b from-emerald-50 to-teal-100/80 border border-emerald-200 p-6">
+              <div class="w-24 h-24 mx-auto mb-3 rounded-2xl bg-white p-2 border border-emerald-200 flex items-center justify-center">
+                <img src="logo.png" alt="Friendly AI Robot in Hikmat Kids" class="w-full h-full object-contain" />
+              </div>
+              <h3 class="font-display font-bold text-2xl text-slate-900">Friendly AI Robot</h3>
+              <p class="text-xs font-extrabold text-emerald-700 uppercase tracking-wider mt-1">
+                All Ages • Smart Habit &amp; Wisdom Buddy
+              </p>
+              <div class="mt-4 inline-block px-3.5 py-1 rounded-full bg-white text-emerald-800 font-extrabold text-xs border border-emerald-200">
+                Gentle Cues &amp; Good Habits
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-5">
+            <div>
+              <h4 class="font-display font-bold text-xl sm:text-2xl text-slate-900">
+                Identity &amp; Gentle Habit Guidance
+              </h4>
+              <p class="mt-2 text-sm sm:text-base text-slate-600 font-semibold leading-relaxed">
+                A cute, compact white-and-teal floating robot with glowing friendly eyes and a pink heart badge on its chest. Instead of lecturing or scolding, it helps Anam and Umar pause, think, and choose wisely.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-white border border-emerald-100">
+                <p class="text-xs font-extrabold text-emerald-700 uppercase">Key Features &amp; Traits</p>
+                <ul class="mt-2 space-y-1.5 text-xs sm:text-sm font-semibold text-slate-700">
+                  <li>• Glowing expressive eyes &amp; pink heart chest badge</li>
+                  <li>• Smooth floating hover with subtle sparkle cues</li>
+                  <li>• Non-musical soft chime/SFX &amp; friendly voice cues</li>
+                </ul>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-emerald-100">
+                <p class="text-xs font-extrabold text-emerald-700 uppercase">Story Role &amp; Signature Identity</p>
+                <p class="mt-2 text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
+                  <strong>Role:</strong> Acts as a playful "pause &amp; reflect" buddy during moral choices and habit building.
+                </p>
+                <p class="mt-1.5 text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">
+                  <strong>Signature:</strong> Rounded white-and-teal shell with a glowing heart and cheerful wave.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW WE CRAFT EACH EPISODE (3D PRODUCTION PIPELINE) -->
+  <section id="crafting" class="py-20 bg-gradient-to-r from-emerald-600 via-teal-600 to-sky-600 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="px-4 py-1 rounded-full bg-white/15 text-white font-display font-bold text-xs uppercase tracking-wider">
+          Behind the Scenes
+        </span>
+        <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl">
+          How Every Hikmat Kids Episode Is Made
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="p-7 rounded-3xl bg-white/10 backdrop-blur-xs border border-white/20">
+          <div class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 font-display font-bold flex items-center justify-center mb-4">01</div>
+          <h3 class="font-display font-bold text-xl">Original Moral Scriptwriting</h3>
+          <p class="mt-2 text-sm text-emerald-50 font-semibold leading-relaxed">
+            Each story begins with a clear ethical lesson written in simple, clean Hindi &amp; Urdu that builds vocabulary and character together.
+          </p>
+        </div>
+        <div class="p-7 rounded-3xl bg-white/10 backdrop-blur-xs border border-white/20">
+          <div class="w-10 h-10 rounded-xl bg-pink-400 text-slate-950 font-display font-bold flex items-center justify-center mb-4">02</div>
+          <h3 class="font-display font-bold text-xl">Custom 3D Modeling &amp; Animation</h3>
+          <p class="mt-2 text-sm text-emerald-50 font-semibold leading-relaxed">
+            Produced in-house by <strong>Tara Motion Studios</strong> using Blender 3D—from character expressions and lighting to colorful environments.
+          </p>
+        </div>
+        <div class="p-7 rounded-3xl bg-white/10 backdrop-blur-xs border border-white/20">
+          <div class="w-10 h-10 rounded-xl bg-emerald-300 text-slate-950 font-display font-bold flex items-center justify-center mb-4">03</div>
+          <h3 class="font-display font-bold text-xl">Vocal &amp; Sound Effects Audio</h3>
+          <p class="mt-2 text-sm text-emerald-50 font-semibold leading-relaxed">
+            100% free of musical instruments—brought to life with warm character voice acting and crisp foley sound effects.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARENTS FAQ & STORY SUGGESTION SECTION -->
+  <section id="faq" class="py-20 bg-[#FFFDF7]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-12">
+        <span class="px-4 py-1 rounded-full bg-amber-100 text-amber-800 font-display font-bold text-xs uppercase tracking-wider">
+          Parent's Guide &amp; FAQ
+        </span>
+        <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl text-slate-900">
+          Questions Parents Often Ask
+        </h2>
+      </div>
+
+      <div class="space-y-4">
+        <details class="group rounded-2xl bg-white border-2 border-emerald-100 p-5 open:border-emerald-400 transition">
+          <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base sm:text-lg text-slate-900 list-none">
+            <span>1. Do Hikmat Kids videos contain background music?</span>
+            <span class="text-emerald-600 font-extrabold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600 font-semibold leading-relaxed">
+            No. All Hikmat Kids episodes are produced without background musical instruments. We use expressive voiceovers, ambient nature sounds, and crisp sound effects so families looking for music-free kids content can watch with complete peace of mind.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl bg-white border-2 border-emerald-100 p-5 open:border-emerald-400 transition">
+          <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base sm:text-lg text-slate-900 list-none">
+            <span>2. What age group are these 3D stories suitable for?</span>
+            <span class="text-emerald-600 font-extrabold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600 font-semibold leading-relaxed">
+            Our stories are crafted primarily for children aged 3 to 12 years, though parents and grandparents enjoy watching them together as family bedtime or weekend moral lessons.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl bg-white border-2 border-emerald-100 p-5 open:border-emerald-400 transition">
+          <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base sm:text-lg text-slate-900 list-none">
+            <span>3. What language is used in Hikmat Kids stories?</span>
+            <span class="text-emerald-600 font-extrabold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600 font-semibold leading-relaxed">
+            We use clean, natural conversational Hindi blended with simple, respectful Urdu words that are easy for young children to understand and repeat politely.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl bg-white border-2 border-emerald-100 p-5 open:border-emerald-400 transition">
+          <summary class="flex items-center justify-between cursor-pointer font-display font-bold text-base sm:text-lg text-slate-900 list-none">
+            <span>4. Can parents suggest a moral topic for a future episode?</span>
+            <span class="text-emerald-600 font-extrabold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600 font-semibold leading-relaxed">
+            Yes! Send your story idea or good-habit topic to <a href="mailto:contact@hikmatkids.in" class="text-emerald-600 underline">contact@hikmatkids.in</a>, visit our <a href="contact.html" class="text-emerald-600 underline">Contact page</a>, or leave a comment on <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer" class="text-pink-600 underline">@hikmatkidsofficial</a>.
+          </p>
+        </details>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DETAILED MULTI-COLUMN FOOTER -->
+  <footer class="bg-slate-950 text-slate-300 border-t-4 border-emerald-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+
+        <!-- Column 1: Brand & Mission (4 Cols) -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-14 h-14 rounded-2xl bg-white p-1.5 ring-2 ring-emerald-400 flex items-center justify-center shrink-0">
+              <img src="logo.png" alt="Hikmat Kids Emblem" class="w-full h-full object-contain" />
+            </div>
+            <div>
+              <p class="font-display font-bold text-white text-xl tracking-wide leading-none">
+                <span class="text-emerald-400">Hikmat</span> <span class="text-pink-400">KIDS</span>
+              </p>
+              <p class="text-xs text-slate-300 font-bold mt-1">3D Moral Stories &amp; Good Habits</p>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed font-semibold">
+            A dedicated children’s 3D animation channel producing clean, modest, and music-free moral stories that inspire honesty, kindness, and good character in young minds.
+          </p>
+          <div class="pt-1 flex flex-wrap gap-2 text-[11px] font-extrabold">
+            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">100% Music-Free</span>
+            <span class="px-3 py-1 rounded-full bg-pink-500/15 text-pink-300 border border-pink-500/30">Kid-Safe 3D</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Explore Stories (2 Cols) -->
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider">Explore</h3>
+          <ul class="space-y-2.5 text-xs sm:text-sm font-semibold text-slate-400">
+            <li><a href="#home" class="hover:text-emerald-400 transition">Home</a></li>
+            <li><a href="#episodes" class="hover:text-emerald-400 transition">Featured Episodes</a></li>
+            <li><a href="#themes" class="hover:text-emerald-400 transition">Moral Themes</a></li>
+            <li><a href="#characters" class="hover:text-emerald-400 transition">Characters</a></li>
+            <li><a href="#crafting" class="hover:text-emerald-400 transition">How We Create</a></li>
+            <li><a href="#faq" class="hover:text-emerald-400 transition">Parent FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Official Channels & Ecosystem (3 Cols) -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider">Channels &amp; Studio</h3>
+          <ul class="space-y-2.5 text-xs sm:text-sm font-semibold text-slate-400">
+            <li>
+              <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer" class="hover:text-rose-400 transition">
+                YouTube (@hikmatkidsofficial) &rarr;
+              </a>
+            </li>
+            <li>
+              <a href="https://taramotionstudios.com" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition">
+                Tara Motion Studios (Parent Studio) &rarr;
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@Tara3DLab" target="_blank" rel="noopener noreferrer" class="hover:text-teal-400 transition">
+                Tara 3D Lab (3D Educational Channel) &rarr;
+              </a>
+            </li>
+            <li>
+              <a href="https://tarasoftlab.com/" target="_blank" rel="noopener noreferrer" class="hover:text-teal-400 transition">
+                TaraSoft Lab (Creator Tools) &rarr;
+              </a>
+            </li>
+            <li>
+              <a href="privacy.html" class="hover:text-white transition">
+                Privacy &amp; Child Safety Policy
+              </a>
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-white transition">
+                Contact &amp; Parent Desk
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact & Parent Desk (3 Cols) -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider">Parent &amp; Media Desk</h3>
+          <p class="text-xs sm:text-sm text-slate-400 font-semibold leading-relaxed">
+            Have a story suggestion, feedback, or collaboration inquiry? Reach out to our team:
+          </p>
+          <div class="space-y-2 text-xs sm:text-sm font-bold">
+            <a href="mailto:contact@hikmatkids.in" class="block text-emerald-400 hover:text-emerald-300 break-all">
+              ✉️ contact@hikmatkids.in
+            </a>
+            <a href="mailto:contact@taramotionstudios.com" class="block text-slate-400 hover:text-white break-all">
+              ✉️ contact@taramotionstudios.com
+            </a>
+          </div>
+          <div class="pt-2">
+            <a href="https://www.youtube.com/@hikmatkidsofficial" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rose-600 text-white font-display font-bold text-xs hover:bg-rose-500 transition">
+              ▶ Subscribe on YouTube
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Made in India Bar -->
+      <div class="mt-12 pt-8 border-t border-slate-800/90 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-semibold text-center md:text-left">
+        <div class="space-y-1">
+          <p>&copy; <span id="year"></span> Hikmat Kids • An Original 3D Animation Initiative by Tara Motion Studios.</p>
+          <p class="text-[11px] text-slate-500">
+            All characters, 3D animations, stories, and artwork are protected by copyright. Unauthorized re-uploading is prohibited.
+          </p>
+        </div>
+        <p class="inline-flex items-center gap-1.5 text-slate-300 font-bold shrink-0">
+          Made with <span class="text-rose-500">❤️</span> in India 🇮🇳
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING HOME BUTTON (APPEARS WHEN SCROLLED DOWN) -->
+  <a id="floating-home-btn" href="#home" aria-label="Back to Top Home"
+     class="fixed bottom-6 right-6 z-40 hidden items-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-emerald-600 to-green-600 text-white font-display font-bold text-xs sm:text-sm shadow-lg shadow-emerald-600/30 hover:brightness-105 transition">
+    <span>↑</span>
+    <span>Home</span>
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+    }
+
+    const floatingHomeBtn = document.getElementById('floating-home-btn');
+    if (floatingHomeBtn) {
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 360) {
+          floatingHomeBtn.classList.remove('hidden');
+          floatingHomeBtn.classList.add('inline-flex');
+        } else {
+          floatingHomeBtn.classList.add('hidden');
+          floatingHomeBtn.classList.remove('inline-flex');
+        }
+      }, { passive: true });
+    }
+
+    const charTabs = document.querySelectorAll('.char-tab-btn');
+    const charPanels = document.querySelectorAll('.char-panel');
+
+    const activeStyles = {
+      anam: ['bg-pink-500', 'text-white', 'shadow-md', 'shadow-pink-500/25'],
+      umar: ['bg-amber-500', 'text-slate-950', 'shadow-md', 'shadow-amber-500/25'],
+      robot: ['bg-emerald-600', 'text-white', 'shadow-md', 'shadow-emerald-600/25']
+    };
+
+    const inactiveStyles = {
+      anam: ['bg-pink-50', 'text-pink-700', 'border-2', 'border-pink-200', 'hover:bg-pink-100'],
+      umar: ['bg-amber-50', 'text-amber-800', 'border-2', 'border-amber-200', 'hover:bg-amber-100'],
+      robot: ['bg-emerald-50', 'text-emerald-800', 'border-2', 'border-emerald-200', 'hover:bg-emerald-100']
+    };
+
+    charTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const selectedKey = tab.getAttribute('data-char-tab');
+
+        charTabs.forEach((t) => {
+          const key = t.getAttribute('data-char-tab');
+          const isSelected = key === selectedKey;
+          t.setAttribute('aria-selected', String(isSelected));
+
+          t.classList.remove(
+            ...activeStyles[key],
+            ...inactiveStyles[key]
+          );
+
+          if (isSelected) {
+            t.classList.add(...activeStyles[key]);
+          } else {
+            t.classList.add(...inactiveStyles[key]);
+          }
+        });
+
+        charPanels.forEach((panel) => {
+          const panelKey = panel.getAttribute('data-char-panel');
+          panel.classList.toggle('hidden', panelKey !== selectedKey);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
